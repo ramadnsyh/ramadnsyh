@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi there 👋, I'm Muhammad Ramadiansyah
 
-<!--
-**ramadnsyh/ramadnsyh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack AI Engineer** — building end-to-end intelligent systems, from data pipelines to production interfaces.
 
-Here are some ideas to get you started:
+### 🛠️ What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 **AI / ML** — LLMs, ML modeling, model training & deployment
+- 🗄️ **Big Data & Orchestration** — distributed data processing, pipelines, workflow orchestration
+- ⚙️ **Backend** — APIs, microservices, system design
+- 🎨 **Frontend** — building responsive, user-facing applications
+- 🔗 **Full Stack** — bridging data, models, and product
+
+### 📫 Connect with me
+
+- 💼 LinkedIn: [muhammad-ramadiansyah](https://www.linkedin.com/in/muhammad-ramadiansyah/)
+- 🧵 Threads: [@mramadnsyh](https://www.threads.com/@mramadnsyh)
+- 🎵 TikTok: [@mramadnsyh](https://www.tiktok.com/@mramadnsyh)
+- 📧 Email: ramadiansyah.appe@gmail.com
